@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "messages": [
+    {
+      "id": "msg_mxsu7qg4_5be1e802",
+      "role": "user",
+      "text": "hi",
+      "at": "2026-12-18T10:20:29.476Z"
+    },
+    {
+      "id": "msg_mxsu7to0_a0ecb0af",
+      "role": "assistant",
+      "text": "Hi! I'm AdminAssistant for TOTT. I can help with:\n\n- **Code:** reading files, searching the repo, and proposing changes.\n- **Movies:** catalogue data in MongoDB.\n- **Link health:** dead-link checks and keep/hide decisions.\n- **Trailer automation:** recent runs and activity.\n- **Schedule:** the \"Next on ToTT\" queue.\n- **Settings and images:** admin settings and Qwen/Kohinoor poster and hero art.\n\nWhat do you need?",
+      "at": "2026-12-18T10:20:33.647Z",
+      "provider": "openrouter",
+      "model": "openrouter/auto",
+      "usage": {
+        "estimatedTokens": 1056
+      }
+    }
+  ]
+}
