@@ -34,6 +34,33 @@
       "usage": {
         "estimatedTokens": 1181
       }
+    },
+    {
+      "id": "msg_mxsu8sln_1d0e3202",
+      "role": "user",
+      "text": "aaj kon si movies relese hui or kis time ? on tott",
+      "at": "2026-12-18T10:21:18.923Z"
+    },
+    {
+      "id": "msg_mxsu9aah_5160bda2",
+      "role": "assistant",
+      "text": "Aaj (18 Dec 2026) ToTT par **5 movies** release hui hain, sabhi **10:04 AM IST** par publish hui:\n\n- **Inception** (2010) — 720p, Sci-Fi\n- **Interstellar** (2014) — 720p, Sci-Fi  \n- **Jannat** (2008) — 1080p, Crime Drama\n- **Jannat 2** (2012) — 1080p, Crime Thriller\n- **Murder 2** (2011) — 1080p, Thriller\n\nSchedule tha 8:00 AM IST ka, lekin auto-publish 10:04 AM IST par hua. Koi movie abhi pending ya scheduled nahi hai aaj ke liye. Aur kuch check karna hai?",
+      "at": "2026-12-18T10:21:41.849Z",
+      "traces": [
+        {
+          "id": "trace_mxsu9193_0",
+          "tool": "list_upcoming",
+          "argsSummary": "day=2026-12-18",
+          "status": "ok",
+          "ms": 403,
+          "resultSummary": "list_upcoming · 0 scheduled + 5 published for 2026-12-18 (2026-12-18 IST): Inception, Interstellar, Jannat, Jannat 2, Murder 2"
+        }
+      ],
+      "provider": "qwen",
+      "model": "qwen3.8-max",
+      "usage": {
+        "estimatedTokens": 1292
+      }
     }
   ]
 }
