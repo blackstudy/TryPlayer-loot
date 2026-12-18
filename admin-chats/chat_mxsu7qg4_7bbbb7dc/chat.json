@@ -95,6 +95,23 @@
       "usage": {
         "estimatedTokens": 1461
       }
+    },
+    {
+      "id": "msg_mxsvwu0a_c0194977",
+      "role": "user",
+      "text": "genrate cow img",
+      "at": "2026-12-18T11:08:00.106Z"
+    },
+    {
+      "id": "msg_mxsvxem0_a8904efe",
+      "role": "assistant",
+      "text": "Lo siento, pero no tengo herramientas disponibles para generar imágenes de vacas. Mis herramientas de generación de imágenes (`kohinoor_generate_poster` y `kohinoor_generate_hero`) están diseñadas exclusivamente para crear pósters y arte hero para las películas del catálogo de TOTT.\n\n¿Te gustaría que te ayude con alguna otra tarea relacionada con el código, la base de datos o la programación de películas?",
+      "at": "2026-12-18T11:08:26.807Z",
+      "provider": "qwen",
+      "model": "qwen3.8-max",
+      "usage": {
+        "estimatedTokens": 1607
+      }
     }
   ]
 }
