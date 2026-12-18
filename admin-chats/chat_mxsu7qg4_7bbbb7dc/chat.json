@@ -17,6 +17,23 @@
       "usage": {
         "estimatedTokens": 1056
       }
+    },
+    {
+      "id": "msg_mxsu806s_9e5902a0",
+      "role": "user",
+      "text": "hi",
+      "at": "2026-12-18T10:20:42.100Z"
+    },
+    {
+      "id": "msg_mxsu868v_4b911ee8",
+      "role": "assistant",
+      "text": "Hi again! What would you like to work on today? Let me know if you need help with code, movie data, link health, or the upcoming schedule.",
+      "at": "2026-12-18T10:20:49.951Z",
+      "provider": "qwen",
+      "model": "qwen3.8-max",
+      "usage": {
+        "estimatedTokens": 1181
+      }
     }
   ]
 }
