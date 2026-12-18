@@ -78,6 +78,23 @@
       "usage": {
         "estimatedTokens": 1380
       }
+    },
+    {
+      "id": "msg_mxsvwbd0_d15e4d62",
+      "role": "user",
+      "text": "tum kon hoo or tumhe kya kya dikha raha h",
+      "at": "2026-12-18T11:07:35.940Z"
+    },
+    {
+      "id": "msg_mxsvwl22_e7cf73bb",
+      "role": "assistant",
+      "text": "Main **AdminAssistant** hoon, TOTT ka internal engineering aur operations copilot. \n\nMain in cheezon ka data dekh sakta hoon aur aapki help kar sakta hoon:\n\n- **Code:** Repo files read karna, code search karna aur changes propose karna.\n- **Movies:** MongoDB ka catalogue data aur movie details check karna.\n- **Link health:** Dead links dekhna aur unpar keep/hide actions lena.\n- **Trailer automation:** Recent runs aur activity logs check karna.\n- **Schedule:** \"Next on ToTT\" queue (aaj/kal ki upc",
+      "at": "2026-12-18T11:07:48.506Z",
+      "provider": "qwen",
+      "model": "qwen3.8-max",
+      "usage": {
+        "estimatedTokens": 1461
+      }
     }
   ]
 }
