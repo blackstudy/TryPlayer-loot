@@ -61,6 +61,23 @@
       "usage": {
         "estimatedTokens": 1292
       }
+    },
+    {
+      "id": "msg_mxsvviod_203f8510",
+      "role": "user",
+      "text": "hi",
+      "at": "2026-12-18T11:06:58.764Z"
+    },
+    {
+      "id": "msg_mxsvvqcu_b3fdd1e1",
+      "role": "assistant",
+      "text": "Hi! How can I help you with TOTT today?",
+      "at": "2026-12-18T11:07:08.718Z",
+      "provider": "qwen",
+      "model": "qwen3.8-max",
+      "usage": {
+        "estimatedTokens": 1380
+      }
     }
   ]
 }
