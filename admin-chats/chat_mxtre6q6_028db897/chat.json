@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "messages": [
+    {
+      "id": "msg_mxtre6q6_e07ee06d",
+      "role": "user",
+      "text": "hi",
+      "at": "2026-12-19T01:49:17.836Z"
+    },
+    {
+      "id": "msg_mxtre8hm_88de0d6c",
+      "role": "assistant",
+      "text": "Qwen: 401: The qwen provider needs a live session. Run `npm run qwen:session`.",
+      "at": "2026-12-19T01:49:20.122Z",
+      "error": "provider"
+    }
+  ]
+}
