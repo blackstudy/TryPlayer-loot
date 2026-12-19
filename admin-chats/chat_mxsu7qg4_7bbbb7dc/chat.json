@@ -112,6 +112,19 @@
       "usage": {
         "estimatedTokens": 1607
       }
+    },
+    {
+      "id": "msg_mxtrbenq_45d71da1",
+      "role": "user",
+      "text": "web serch se pata karo is hafte kon si letest movies aaygi or kyo ?",
+      "at": "2026-12-19T01:47:08.149Z"
+    },
+    {
+      "id": "msg_mxtrbpmo_f1b11eb6",
+      "role": "assistant",
+      "text": "Qwen: 401: The qwen provider needs a live session. Run `npm run qwen:session`.",
+      "at": "2026-12-19T01:47:22.368Z",
+      "error": "provider"
     }
   ]
 }
