@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "messages": [
+    {
+      "id": "msg_mxuogub5_e0903dc6",
+      "role": "user",
+      "text": "IS HAFTE THEATERS ME KON SI MOVIES AANE WALI H",
+      "at": "2026-12-19T17:15:09.041Z"
+    },
+    {
+      "id": "msg_mxuoh8mp_91e377da",
+      "role": "assistant",
+      "text": "Network error — the assistant could not be reached. Check your connection and retry.",
+      "at": "2026-12-19T17:15:27.601Z",
+      "error": "network"
+    }
+  ]
+}
