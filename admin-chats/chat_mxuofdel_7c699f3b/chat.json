@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "messages": [
+    {
+      "id": "msg_mxuofdel_f3810313",
+      "role": "user",
+      "text": "KAL KON SI MOVIES AANE WALI H ON TOTT",
+      "at": "2026-12-19T17:14:00.476Z"
+    },
+    {
+      "id": "msg_mxuofw84_77c08a7e",
+      "role": "assistant",
+      "text": "Kal (Sunday, 20 Dec 2026) TOTT par total **8 movies** schedule hain. Sabhi subah **8:00 am IST** par publish hongi:\n\n* **3 Idiots** (2009) - Comedy, 1080p\n* **Baahubali: The Beginning** (2015) - Action, 1080p\n* **Dangal** (2016) - Drama, 1080p\n* **Guzaarish** (2010) - HD\n* **Jazbaa** (2015) - HD\n* **Khoobsurat** (2014) - HD\n* **Phantom** (2015) - HD\n* **Tanu Weds Manu Returns** (2015) - HD\n\nSettings me `autoPublish: true` hai, toh ye sab time par automatically live ho jayengi.",
+      "at": "2026-12-19T17:14:24.868Z",
+      "traces": [
+        {
+          "id": "trace_mxuofl43_0",
+          "tool": "list_upcoming",
+          "argsSummary": "day=2026-12-20",
+          "status": "ok",
+          "ms": 992,
+          "resultSummary": "list_upcoming · 8 scheduled + 0 published for 2026-12-20 (2026-12-20 IST): 3 Idiots, Baahubali: The Beginning, Dangal, Guzaarish, Jazbaa, Khoobsurat, Phantom, Tanu Weds Manu Re · next Sun, 20 Dec 2026, 8:00 am IST"
+        }
+      ],
+      "provider": "qwen",
+      "model": "qwen3.8-max",
+      "usage": {
+        "estimatedTokens": 1125
+      }
+    }
+  ]
+}
