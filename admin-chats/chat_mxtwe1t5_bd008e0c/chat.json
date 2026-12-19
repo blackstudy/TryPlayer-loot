@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "messages": [
+    {
+      "id": "msg_mxtwe1t5_426c6087",
+      "role": "user",
+      "text": "hi",
+      "at": "2026-12-19T04:09:09.545Z"
+    },
+    {
+      "id": "msg_mxtwecrs_51aba25a",
+      "role": "assistant",
+      "text": "Hi! How can I help you with TOTT today? Let me know what you need to check, fix, or automate.",
+      "at": "2026-12-19T04:09:23.752Z",
+      "provider": "qwen",
+      "model": "qwen3.8-max",
+      "usage": {
+        "estimatedTokens": 1065
+      }
+    }
+  ]
+}
