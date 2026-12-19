@@ -17,6 +17,23 @@
       "usage": {
         "estimatedTokens": 1065
       }
+    },
+    {
+      "id": "msg_mxuoe27o_3db933dc",
+      "role": "user",
+      "text": "HI",
+      "at": "2026-12-19T17:12:59.316Z"
+    },
+    {
+      "id": "msg_mxuoejvr_872847d5",
+      "role": "assistant",
+      "text": "Hi again! What can I help you with today? Let me know if you need to check code, movies, health, settings, or anything else in TOTT.",
+      "at": "2026-12-19T17:13:22.215Z",
+      "provider": "qwen",
+      "model": "qwen3.8-max",
+      "usage": {
+        "estimatedTokens": 1100
+      }
     }
   ]
 }
