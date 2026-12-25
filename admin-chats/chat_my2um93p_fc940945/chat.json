@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "messages": [
+    {
+      "id": "msg_my2um93o_d6234432",
+      "role": "user",
+      "text": "hi",
+      "at": "2026-12-25T10:29:28.596Z"
+    },
+    {
+      "id": "msg_my2umac1_e6c5fa37",
+      "role": "assistant",
+      "text": "Hello! How can I help you today?",
+      "at": "2026-12-25T10:29:30.193Z",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "estimatedTokens": 1065
+      }
+    }
+  ]
+}
